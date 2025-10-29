@@ -1,0 +1,4 @@
+org\foneya\dev\devquests\Quest.class
+org\foneya\dev\devquests\database\DatabaseManager.class
+org\foneya\dev\devquests\Reward.class
+org\foneya\dev\devquests\QuestsDev.class

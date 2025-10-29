@@ -1,0 +1,24 @@
+# Database settings
+database:
+  type: sqlite
+  file: quests.db
+
+# GUI settings
+gui:
+  title: "§eДоступные квесты"
+  size: 54
+
+# Messages
+messages:
+  quest_complete: "§aКвест выполнен: %quest_name%"
+  quest_progress_title: "§eВаши текущие квесты:"
+  quests_updated: "§aКвесты обновлены!"
+  reward_received: "§aВы получили награду!"
+  quest_accepted: "§aВы приняли квест: %quest_name%"
+  quest_already_active: "§cЭтот квест уже активен!"
+  max_quests_reached: "§cВы достигли максимального количества активных квестов!"
+
+# Default settings
+defaults:
+  max_active_quests: 5
+  max_progression_level: 10

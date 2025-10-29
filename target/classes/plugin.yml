@@ -1,0 +1,19 @@
+name: DevQuests
+version: 1.5.0
+main: org.foneya.dev.devquests.QuestsDev
+api-version: 1.16
+depend: [Vault]
+commands:
+  quests:
+    description: Manage quests and open the quests GUI
+    usage: /<command> [reload]
+  questprogress:
+    description: Display your current quest progress
+    usage: /<command>
+  qtest:
+    description: Test how many of a specific item you have in your inventory
+    usage: /<command> <item>
+permissions:
+  quests.reload:
+    description: Allows reloading of the quests configuration
+    default: op

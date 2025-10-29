@@ -1,0 +1,6 @@
+{
+    "yaml.schemas": {
+        "https://json.schemastore.org/bukkit-plugin.json": "file:///d%3A/Projects/Java/DevQuests/src/main/resources/plugin.yml"
+    },
+    "java.compile.nullAnalysis.mode": "automatic"
+}

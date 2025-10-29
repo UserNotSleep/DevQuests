@@ -1,0 +1,86 @@
+quests:
+  zombie_hunter:
+    type: KILL
+    name: "Охотник на зомби"
+    description: "Уничтожьте 20 зомби"
+    required_amount: 20
+    target: ZOMBIE
+    progression: 0
+    rewards:
+      1:
+        type: ITEM
+        value: DIAMOND_SWORD
+        amount: 1
+      2:
+        type: MONEY
+        value: coins
+        amount: 1000
+      3:
+        type: EXP
+        value: exp
+        amount: 500
+
+  diamond_collector:
+    type: COLLECT
+    name: "Алмазный коллекционер"
+    description: "Соберите 10 алмазов"
+    required_amount: 10
+    target: DIAMOND
+    progression: 1
+    rewards:
+      1:
+        type: ITEM
+        value: DIAMOND_BLOCK
+        amount: 2
+      2:
+        type: COMMAND
+        value: "give %player% enchanted_book{StoredEnchantments:[{id:fortune,lvl:3}]} %amount%"
+        amount: 1
+
+  master_miner:
+    type: MINE
+    name: "Мастер шахтер"
+    description: "Добудьте 64 железной руды"
+    required_amount: 64
+    target: IRON_ORE
+    progression: 2
+    rewards:
+      1:
+        type: MONEY
+        value: coins
+        amount: 2000
+      2:
+        type: ITEM
+        value: NETHERITE_PICKAXE
+        amount: 1
+
+  master_fisher:
+    type: FISH
+    name: "Мастер рыболов"
+    description: "Поймайте 30 рыб"
+    required_amount: 30
+    target: ANY
+    progression: 3
+    rewards:
+      1:
+        type: ITEM
+        value: FISHING_ROD
+        amount: 1
+      2:
+        type: MONEY
+        value: coins
+        amount: 2000
+
+  expert_crafter:
+    type: CRAFT
+    name: "Опытный ремесленник"
+    description: "Создайте 5 алмазных мечей"
+    required_amount: 5
+    target: DIAMOND_SWORD
+    progression: 4
+    rewards:
+      1:
+        type: ITEM
+        value: ENCHANTING_TABLE
+        amount: 1
+
